@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\hotelregmvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|E:\\hotelregmvc\\hotelregmvc\\views\\regp1\\page2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|solutionrelative:hotelregmvc\\views\\regp1\\page2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|e:\\hotelregmvc\\hotelregmvc\\controllers\\regp1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|solutionrelative:hotelregmvc\\controllers\\regp1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|E:\\hotelregmvc\\hotelregmvc\\views\\regp1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|solutionrelative:hotelregmvc\\views\\regp1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|E:\\hotelregmvc\\hotelregmvc\\models\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{060D7C22-BAA8-4209-A54F-7D27E386E455}|hotelregmvc\\hotelregmvc.csproj|solutionrelative:hotelregmvc\\models\\reg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "page2.cshtml",
+              "DocumentMoniker": "E:\\hotelregmvc\\hotelregmvc\\Views\\regp1\\page2.cshtml",
+              "RelativeDocumentMoniker": "hotelregmvc\\Views\\regp1\\page2.cshtml",
+              "ToolTip": "E:\\hotelregmvc\\hotelregmvc\\Views\\regp1\\page2.cshtml",
+              "RelativeToolTip": "hotelregmvc\\Views\\regp1\\page2.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-20T15:40:10.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "reg.cs",
+              "DocumentMoniker": "E:\\hotelregmvc\\hotelregmvc\\Models\\reg.cs",
+              "RelativeDocumentMoniker": "hotelregmvc\\Models\\reg.cs",
+              "ToolTip": "E:\\hotelregmvc\\hotelregmvc\\Models\\reg.cs",
+              "RelativeToolTip": "hotelregmvc\\Models\\reg.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAALUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T06:19:27.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "regp1Controller.cs",
+              "DocumentMoniker": "E:\\hotelregmvc\\hotelregmvc\\Controllers\\regp1Controller.cs",
+              "RelativeDocumentMoniker": "hotelregmvc\\Controllers\\regp1Controller.cs",
+              "ToolTip": "E:\\hotelregmvc\\hotelregmvc\\Controllers\\regp1Controller.cs",
+              "RelativeToolTip": "hotelregmvc\\Controllers\\regp1Controller.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAgwA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T05:50:38.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\hotelregmvc\\hotelregmvc\\Views\\regp1\\Create.cshtml",
+              "RelativeDocumentMoniker": "hotelregmvc\\Views\\regp1\\Create.cshtml",
+              "ToolTip": "E:\\hotelregmvc\\hotelregmvc\\Views\\regp1\\Create.cshtml",
+              "RelativeToolTip": "hotelregmvc\\Views\\regp1\\Create.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAEwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T05:35:10.958Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
